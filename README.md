@@ -1,20 +1,26 @@
 ### 👋 Olá, eu sou o Pedro Henrique Balbino!
 
-Sou estudante de **Engenharia de Software** e desenvolvedor **back-end** em formação. Moro em **Brasília – DF**.
+Sou **Estagiário de TI** no **Sistema FIBRA (SESI/SENAI/IEL)** e estudante de **Engenharia de Software** no **UNICEPLAC**. Moro em **Brasília – DF**.
 
-Gosto de entender como as coisas funcionam por trás da tela: regras de negócio, APIs e banco de dados. Hoje dedico meus estudos a **Java** e **PHP com Laravel**, sempre buscando escrever código limpo, organizado e fácil de manter. 💻
+Atuo no desenvolvimento de sistemas com **PHP e Laravel**, criando APIs, componentes e integrações com sistemas legados. Também construo **automações e dashboards** com a **Microsoft Power Platform** e participo de todo o ciclo dos projetos: do levantamento de requisitos à implantação das soluções. 💻
 
 ### 🎯 No que estou focado
 
-Aprofundando meus conhecimentos em **Laravel**, **Java orientado a objetos** e **SQL**, além de boas práticas como versionamento com Git, Clean Code e testes.
+Aprofundando meus conhecimentos em **desenvolvimento back-end com Laravel**, **integração de APIs** e **automação de processos**, além de estudar **Java** para ampliar minha base em orientação a objetos.
 
-Estou em busca da minha primeira oportunidade como **estagiário ou desenvolvedor júnior**, em Brasília ou remoto.
+Tenho interesse especial em **Inteligência Artificial & Automação** e em soluções que tragam **eficiência operacional** para o negócio.
 
-### 🛠️ Tecnologias com que trabalho
+### 🛠️ Tecnologias
 
-Java · PHP · Laravel · MySQL · HTML · CSS · Bootstrap · C · Git
+**Back-end:** PHP · Laravel · APIs REST · integração com sistemas legados · Java
+
+**Banco de dados:** MySQL · SQL
+
+**Power Platform & Microsoft:** Power Apps · Power Automate · Power BI · Dynamics 365
+
+**Ferramentas:** Git e GitHub · Composer · VS Code
 
 ### 🌎 Onde me encontrar
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrohenriquebalbino/)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:SEU-EMAIL@gmail.com)
