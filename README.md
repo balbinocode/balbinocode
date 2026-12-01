@@ -14,7 +14,7 @@ Tenho interesse especial em **Inteligência Artificial & Automação** e em solu
 
 **Back-end:** PHP · Laravel · APIs REST · integração com sistemas legados · Java
 
-**Banco de dados:** MySQL · SQL
+**Banco de dados:** SQL Server · MySQL · SQL
 
 **Power Platform & Microsoft:** Power Apps · Power Automate · Power BI · Dynamics 365
 
